@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.bg-gradient-brand {
+  background: linear-gradient(135deg, #9F216C 0%, #7B247C 50%, #5E2B8D 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #9F216C, #5E2B8D);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.continuous-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.continuous-scroll::-webkit-scrollbar-thumb {
+  background-color: #E2E8F0;
+  border-radius: 4px;
+}
